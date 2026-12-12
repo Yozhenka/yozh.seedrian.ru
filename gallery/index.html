@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Галерея</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="icon" type="image/svg" href="/assets/svg/icon.svg">
+    <script src="/assets/script.js" defer></script>
+    <script src="/assets/js/preview.js" defer></script>
+    <script src="/assets/js/gallery.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&display=swap" rel="stylesheet">
+</head>
+ 
+<body>
+    <div class="animated-bg"></div>
+    <div class="container block">
+        <div class="card header block">
+            <img id="site-logo" src="/assets/svg/icon.svg" class="icon" />
+            <img id="site-wordmark" src="/assets/svg/wordmark.svg" class="wordmark" />
+        </div>
+        <div class="content">
+            <div class="marks">
+                <a href="/#fursona" class="hitbox"><span class="block marker orange"><< назад</span></a>
+                <a class="hitbox"><span class="block marker purple" data-id="1">галерея</span></a>
+            </div>
+ 
+            <div class="card info" data-id="1" style="display:flex">
+                <div class="gallery">
+                    <div class="grid" id="gallery-grid"></div>
+
+                    <div class="pager">
+                        <button id="gallery-prev" type="button">‹ назад</button>
+                        <span   id="gallery-page-label"></span>
+                        <button id="gallery-next" type="button">вперёд ›</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+    <script type="application/json" id="gallery-data">
+    {
+        "authors": [
+            "vgen.co/RaeRaeyx",                     
+            "vk.ru/scribble_corner",                
+            "PurpleRabbit",                         
+            "vk.ru/ninaloh",                        
+            "t.me/narovcomics",                     
+            "t.me/Turkenshtane_drawsTG",            
+            "bsky.app/profile/groxoid.bsky.social", 
+            "Elen",                                 
+            "t.me/chudesinki76",                               
+            "vk.ru/new_mine_look",                  
+            "Me!",                                  
+            "t.me/mangalibiral",                    
+            "t.me/zumerskoe_nebitie",               
+            "vk.com/id614674868",                   
+            "vk.com/e_daniisimo",                   
+            "vk.ru/paprika_kororo",                 
+            "vk.ru/fellveronika",                   
+            "vk.ru/mishykishy",                     
+            "vk.com/idhank18",                      
+            "vk.ru/alenalolkorvalol",
+            "t.me/DefauIt_Exe",
+            "t.me/unholydemblue",
+            "t.me/ingeosher",     
+            "vk.ru/hwwsqt", 
+            "niksavc",
+            "tiktok.com/@xitrax76",
+            "t.me/Niakitooo",
+            "t.me/riouville1"          
+        ],
+        "items": [
+            ["1.png", 0], ["2.png", 0], ["3.jpg", 0], ["4.png", 0], ["5.png", 1], ["6.png", 2],
+            ["7.png", 3], ["8.png", 2], ["9.jpg", 0], ["10.jpg", 4], ["11.jpg", 4], ["12.png", 0],
+            ["13.png", 5], ["14.png", 5], ["15.png", 5], ["16.png", 5], ["17.png", 6], ["18.png", 6],
+            ["19.png", 6], ["20.jpg", 7], ["21.png", 5], ["22.png", 5], ["23.png", 5], ["24.jpg", 2],
+            ["25.png", 5], ["26.png", 5], ["27.png", 5], ["28.jpg", 8], ["29.png", 9], ["30.png", 5],
+            ["31.png", 5], ["32.png", 5], ["33.png", 10], ["34.png", 5], ["35.jpg", 11], ["36.jpg", 11],
+            ["37.jpg", 12], ["38.jpg", 5], ["39.jpg", 5], ["40.jpg", 5], ["41.png", 5], ["42.jpg", 5],
+            ["43.png", 5], ["44.png", 5], ["45.png", 13], ["46.png", 14], ["47.mp4", 15], ["48.jpg", 16],
+            ["49.jpg", 5], ["50.png", 17], ["51.jpg", 18], ["52.png", 19], ["53.jpg", 11], ["54.png", 5],
+            ["55.png", 20], ["56.png", 21], ["57.png", 22], ["58.png", 23], ["59.jpg", 24], ["60.jpg", 8],
+            ["61.jpg", 8], ["62.png", 25], ["63.png", 26], ["64.png", 27]
+        ]
+    }
+    </script>
+
+</body>
+ 
+</html>

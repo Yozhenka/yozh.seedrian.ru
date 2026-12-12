@@ -1,0 +1,13 @@
+p, h1, h2, h3, h4 {
+   color: #13330b;
+}
+
+a, a:visited {
+    color: #00bf0a;
+}
+
+.animated-bg {
+    background-image:
+        url('/assets/svg/BCG2.svg'),
+        linear-gradient(#4cc261, #349858);
+}
