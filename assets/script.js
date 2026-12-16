@@ -4,13 +4,13 @@ const BIRTHDATE = '2006-10-18';
 
 const ASSETS = {
   newYear: {
-    css: 'assets/css/winter.css',
+    css: '/assets/css/winter.css',
     logoSrc: 'assets/svg/icon-ny.svg',
     wordmarkSrc: 'assets/svg/wordmark-ny.svg',
   },
   birthday: {
-    logoSrc: 'assets/svg/icon-bday.svg',
-    wordmarkSrc: 'assets/svg/wordmark.svg',
+    logoSrc: '/assets/svg/icon-bday.svg',
+    wordmarkSrc: '/assets/svg/wordmark.svg',
   },
   duo: {
     css: '/assets/css/duo.css',
